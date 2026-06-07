@@ -86,7 +86,7 @@ W1 = np.random.randn(INPUT_SIZE,  HIDDEN_SIZE) * 0.01
 b1 = np.zeros((1, HIDDEN_SIZE))
 
 # %%
-# # output layer
+# output layer
 W2 = np.random.randn(HIDDEN_SIZE, OUTPUT_SIZE) * 0.01
 b2 = np.zeros((1, OUTPUT_SIZE))
 

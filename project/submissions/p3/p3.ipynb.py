@@ -1,5 +1,5 @@
 # %% [markdown]
-# # Small decision tree
+# ## Small decision tree
 
 # %%
 import tensorflow as tf
@@ -132,7 +132,7 @@ def predict(features, tree=decision_tree):
         return predict(features, tree["over"])
 
 # %% [markdown]
-# # 4 Test
+# ## 4 Test
 
 # %%
 test_images = 10
@@ -147,7 +147,7 @@ for i in range(len(image_predictions)):
 # Het valt me op dat de accuracy laag is
 
 # %% [markdown]
-# # 5 Embedded
+# ## 5 Embedded
 
 # %% [markdown]
 # Mijn programma zou hier op kunnen runnen. Als python + libraries te veel overhead zouden brengen zou het herschreven kunnen worden in een lower level programmeertaal en de tree als bijv. json kunnen worden opgelsagen 

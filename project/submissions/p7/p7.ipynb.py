@@ -1,5 +1,5 @@
 # %% [markdown]
-# # Decision tree met Gini
+# ## Decision tree met Gini
 
 # %%
 import numpy as np
